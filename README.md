@@ -4,7 +4,18 @@
 
 Разрабатываю API на **FastAPI и Django**, пишу Telegram-ботов и интеграции с внешними сервисами. Ищу стажировку или позицию junior Python-разработчика. Живу в Санкт-Петербурге, рассматриваю удалённую и гибридную работу.
 
-**Стек** · Python, PostgreSQL, SQLAlchemy, Alembic, Pydantic, pytest, Docker Compose, Git
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
+**Стек** · Python, FastAPI, Django, PostgreSQL, SQLAlchemy, Alembic, Pydantic, pytest, Docker Compose, Git
 
 ## Избранные проекты
 
@@ -43,6 +54,21 @@
 
 - **«Миронико»**. Для сайта логистической компании сделал предпросмотр на FastAPI и статическую сборку из общих шаблонов Jinja2. Тексты и контакты можно менять в JSON.
 - **MovieBot**. Telegram-бот ищет фильмы через внешний API, показывает подборки и сохраняет историю запросов каждого чата в SQLite. [Код бота](https://github.com/vladsu-dev/moviebot)
+
+## Учебные проекты Hyperskill
+
+Восемь проектов курсов «Python Developer» и «Основы Python с практическими проектами»: **47 автотестов**, README на русском и инструкция по запуску в каждом репозитории. Для Django-проектов добавлены демо-данные и тесты бизнес-логики.
+
+| Проект | Стек | Что реализовано |
+|---|---|---|
+| [Bike Shop](https://github.com/vladsu-dev/bike-shop) | Django, SQLite | Каталог велосипедов и оформление заказов: проверка остатков, атомарное списание рам, сёдел, покрышек и корзин |
+| [HyperNews Portal](https://github.com/vladsu-dev/hypernews-portal) | Django, JSON | Лента новостей по датам, поиск по заголовкам, создание статей с CSRF-защитой |
+| [Hypercar Service Center](https://github.com/vladsu-dev/hypercar-service-center) | Django, threading | Приоритетная очередь клиентов, талоны и расчёт времени ожидания |
+| [Web Scraper](https://github.com/vladsu-dev/web-scraper) | requests, BeautifulSoup | Сбор описаний книг с рейтингом Five stars и сохранение в текстовые файлы |
+| [Flashcards](https://github.com/vladsu-dev/flashcards) | Python | Карточки «термин — определение», статистика ошибок, импорт и экспорт JSON, журнал диалога |
+| [Bill Splitter](https://github.com/vladsu-dev/bill-splitter) | Python | Деление счёта между друзьями и режим случайного «счастливчика» |
+| [Кредитный калькулятор](https://github.com/vladsu-dev/credit-calculator) | Python | Аннуитетные и дифференцированные платежи, переплата, проверка параметров |
+| [Corner Shop Calculator](https://github.com/vladsu-dev/corner-shop-calculator) | Python | Доход магазина, расходы и чистая прибыль |
 
 ## Образование
 
