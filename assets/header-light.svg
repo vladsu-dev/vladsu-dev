@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Владислав Субарев — Python backend-разработчик</title>
+  <desc id="desc">Санкт-Петербург, удалённо или гибрид. Справа — окно кода с примером эндпоинта FastAPI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAF9F6"/>
+      <stop offset="0.55" stop-color="#F3F7F5"/>
+      <stop offset="1" stop-color="#E8F2EF"/>
+    </linearGradient>
+    <radialGradient id="glow-teal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#93C5FD" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#0F172A" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <circle cx="1060" cy="10" r="280" fill="url(#glow-teal)"/>
+    <circle cx="120" cy="330" r="240" fill="url(#glow-blue)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+
+    <!-- Статус -->
+    <rect x="64" y="54" width="262" height="34" rx="17" fill="#0F766E" fill-opacity="0.07" stroke="#0F766E" stroke-opacity="0.28"/>
+    <circle cx="83" cy="71" r="3.6" fill="#0F766E"/>
+    <text x="95" y="76" fill="#0F766E" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1">PYTHON BACKEND DEVELOPER</text>
+
+    <!-- Имя и специализация -->
+    <text x="64" y="178" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-0.5">Владислав Субарев</text>
+    <text x="66" y="225" font-family="Arial, Helvetica, sans-serif" font-size="22">
+      <tspan fill="#0F172A" font-weight="700">Санкт-Петербург</tspan>
+      <tspan fill="#0F766E"> · </tspan>
+      <tspan fill="#475569">удалённо или гибрид</tspan>
+    </text>
+
+    <!-- Декоративное окно кода -->
+    <g filter="url(#shadow)">
+      <rect x="716" y="44" width="420" height="216" rx="16" fill="url(#card)" stroke="#0F172A" stroke-opacity="0.10"/>
+    </g>
+    <circle cx="742" cy="66" r="4.6" fill="#FF5F57"/>
+    <circle cx="758" cy="66" r="4.6" fill="#FEBC2E"/>
+    <circle cx="774" cy="66" r="4.6" fill="#28C840"/>
+    <text x="1112" y="70" text-anchor="end" fill="#64748B" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="13">app.py</text>
+    <line x1="716" y1="88" x2="1136" y2="88" stroke="#0F172A" stroke-opacity="0.08"/>
+
+    <g font-family="Menlo, Consolas, 'Courier New', monospace" font-size="16">
+      <text x="740" y="118"><tspan fill="#7C3AED">from</tspan><tspan fill="#0F172A"> fastapi </tspan><tspan fill="#7C3AED">import</tspan><tspan fill="#0F172A"> </tspan><tspan fill="#0369A1">FastAPI</tspan></text>
+      <text x="740" y="139"><tspan fill="#0F172A">app</tspan><tspan fill="#64748B"> = </tspan><tspan fill="#0369A1">FastAPI</tspan><tspan fill="#64748B">()</tspan></text>
+      <text x="740" y="181"><tspan fill="#0F766E">@app.get</tspan><tspan fill="#64748B">(</tspan><tspan fill="#15803D">"/health"</tspan><tspan fill="#64748B">)</tspan></text>
+      <text x="740" y="202"><tspan fill="#7C3AED">def</tspan><tspan fill="#0F172A"> health</tspan><tspan fill="#64748B">() -&gt; </tspan><tspan fill="#0369A1">dict</tspan><tspan fill="#64748B">[</tspan><tspan fill="#0369A1">str</tspan><tspan fill="#64748B">, </tspan><tspan fill="#0369A1">str</tspan><tspan fill="#64748B">]:</tspan></text>
+      <text x="740" y="223"><tspan fill="#7C3AED">    return</tspan><tspan fill="#64748B"> {</tspan><tspan fill="#15803D">"status"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#15803D">"ok"</tspan><tspan fill="#64748B">}</tspan></text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="23.5" fill="none" stroke="#0F172A" stroke-opacity="0.08"/>
+</svg>

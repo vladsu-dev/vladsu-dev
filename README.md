@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Владислав Субарев — Python backend-разработчик" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+  <img src="assets/header-light.svg" alt="Владислав Субарев — Python backend-разработчик. Санкт-Петербург, удалённо или гибрид." width="100%" />
+</picture>
 
-Разрабатываю API на **FastAPI и Django**, пишу Telegram-ботов и интеграции с внешними сервисами. Ищу стажировку или позицию junior Python-разработчика. Живу в Санкт-Петербурге, рассматриваю удалённую и гибридную работу.
+Разрабатываю API на **FastAPI и Django**, пишу Telegram-ботов и интеграции с внешними сервисами. Ищу стажировку или junior-позицию Python-разработчика.
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -15,7 +17,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-**Стек** · Python, FastAPI, Django, PostgreSQL, SQLAlchemy, Alembic, Pydantic, pytest, Docker Compose, Git
+**Также:** Alembic, Pydantic, Docker Compose.
 
 ## Избранные проекты
 
@@ -73,3 +75,8 @@
 ## Образование
 
 Учусь в ГУАП на направлении «Информатика и вычислительная техника» и на программе «Профессия Python-разработчик» в Skillbox.
+
+## Контакты
+
+[![Email](https://img.shields.io/badge/Email-vladsubarev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vladsubarev@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@Vlad__s__u__b__a__r__u-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Vlad_s_u_b_a_r_u)
