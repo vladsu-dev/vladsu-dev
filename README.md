@@ -32,7 +32,7 @@ ScopeLeash — мой open-source инструмент для DeepSeek Harness. 
 
 ### [Beauty Booking — запись в салон красоты через Telegram](https://github.com/vladsu-dev/beauty-booking)
 
-Telegram-бот и мини-приложение для записи в салон красоты плюс Django-админка для владельца. Клиент выбирает услугу, мастера и время, может перенести или отменить визит; администратор ведёт расписание, цены, клиентов и рассылки. Записи не пересекаются по времени, а цена и длительность сохраняются в самом визите — изменение прайса не переписывает историю. Уведомления и рассылки работают через очередь на Redis. Что уже готово и какие риски остались, я подробно описал в [аудите](https://github.com/vladsu-dev/beauty-booking/blob/main/docs/AUDIT.md) и [плане развития](https://github.com/vladsu-dev/beauty-booking/blob/main/docs/ROADMAP.md).
+Telegram-бот и мини-приложение для записи в салон красоты плюс Django-админка для владельца. Клиент выбирает услугу, мастера и время, может перенести или отменить визит; администратор ведёт расписание, цены, клиентов и рассылки. Записи не пересекаются по времени, а цена и длительность сохраняются в самом визите — изменение прайса не переписывает историю. Уведомления и рассылки работают через очередь на Redis. Подробности — в [README проекта](https://github.com/vladsu-dev/beauty-booking#readme).
 
 `Python 3.13` · `Django 5.2` · `PostgreSQL 16` · `Redis 7` · `Docker Compose` · `79 тестов` · CI · MIT
 
@@ -44,37 +44,37 @@ Telegram-бот, с которым можно пройти путь от кор�
 
 ### [Student Task Manager — веб-планировщик учебных заданий](https://github.com/vladsu-dev/student-task-manager)
 
-Учебный планировщик, который вырос из моей курсовой работы. У него есть REST API, Swagger и простой адаптивный интерфейс без сборщика. Задачи можно фильтровать по предмету, статусу, приоритету и срокам, искать по-русски без учёта регистра, выгружать в CSV и восстанавливать из JSON-копии. Материалы защиты и презентацию я тоже оставил в репозитории.
+Планировщик учебных заданий с REST API, Swagger и простым адаптивным интерфейсом без сборщика. Задачи можно фильтровать по предмету, статусу, приоритету и срокам, искать по-русски без учёта регистра, выгружать в CSV и восстанавливать из JSON-копии.
 
 `Python 3.13+` · `FastAPI` · `SQLAlchemy 2` · `SQLite` · `pytest` · `46 тестов` · CI · MIT
 
-[Материалы защиты](https://github.com/vladsu-dev/student-task-manager/tree/main/docs) · [Скриншот интерфейса](https://github.com/vladsu-dev/student-task-manager/blob/main/docs/screenshots/app_desktop.png)
+[Скриншот интерфейса](https://github.com/vladsu-dev/student-task-manager/blob/main/docs/screenshots/app_desktop.png)
 
 ## Командный проект
 
 ### [«Авача» — API для гонки на Камчатке](https://github.com/St3pAn1ndzy/kamchatka_race_back/tree/develop)
 
-На хакатоне Skillbox наша команда делала backend для зрителей и организаторов гонки. Я отвечал за справочники и миграции PostgreSQL, публичные роуты, вход в админку, привязку GPS-трекеров, судейские отметки, импорт маршрутов KML/GPX, тесты и документацию. Из 35 моих pull request в основную ветку попали 31.
+На хакатоне Skillbox наша команда делала backend для зрителей и организаторов гонки. Я отвечал за справочники и миграции PostgreSQL, публичные роуты, вход в админку, привязку GPS-трекеров, судейские отметки, импорт маршрутов KML/GPX, тесты и документацию. Из 35 моих pull request принято 31.
 
 <details>
 <summary>Список моих pull request</summary>
 
 - **Справочники и доменные модели:** сезоны и дисциплины ([#34](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/34)), FAQ ([#10](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/10)), события расписания ([#11](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/11)), местоположение зрителя ([#15](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/15)), сохранённые и общие события ([#16](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/16), [#29](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/29)), обратная связь ([#28](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/28)).
-- **API и админка:** публичные роуты новостей, расписания и FAQ ([#19](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/19)), вход и защита админки ([#25](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/25), [#54](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/54)), статусы гонки ([#31](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/31)), здоровье оборудования ([#32](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/32)), свежесть трекинга ([#36](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/36)), прогресс этапа ([#39](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/39)), карта ([#46](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/46)).
+- **API и админка:** публичные роуты новостей, расписания и FAQ ([#19](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/19)), вход и защита админки ([#25](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/25), [#54](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/54)), статусы гонки ([#31](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/31)), здоровье оборудования ([#32](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/32)), свежесть трекинга ([#36](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/36)), прогресс этапа ([#39](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/39)), карта ([#46](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/46)), исправления админки ([#65](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/65)), маршрут этапа в админке ([#37](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/37)).
 - **Трекеры и судейство:** назначение GPS-трекеров участникам ([#40](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/40)), создание и корректировка судейских отметок с причиной и аудитом изменений ([#41](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/41), [#49](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/49)), тесты результатов ([#45](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/45)).
-- **Маршруты:** импорт KML/GPX с предпросмотром ([#63](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/63)) и замена трассы с сохранением GPS-истории и пересчётом прогресса ([#64](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/64)).
-- **Надёжность и документация:** изоляция тестовых ресурсов ([#50](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/50)), тесты аудита и статусов ([#58](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/58)), демосценарий трекера ([#66](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/66)), руководство администратора и инструкции запуска ([#57](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/57), [#68](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/68)).
+- **Маршруты:** импорт KML/GPX с предпросмотром ([#63](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/63)) замена трассы с сохранением GPS-истории и пересчётом прогресса ([#64](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/64)) и загрузка файлов этапов ([#59](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/59)).
+- **Надёжность и документация:** изоляция тестовых ресурсов ([#50](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/50)), тесты аудита и статусов ([#58](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/58)), демосценарий трекера ([#66](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/66)), руководство администратора и инструкции запуска ([#57](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/57), [#68](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/68)), игнорирование локальных файлов редакторов ([#24](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/24)), переход на синтаксис `| None` и исправление имени индекса ([#8](https://github.com/St3pAn1ndzy/kamchatka_race_back/pull/8)).
 
 </details>
 
 ## Другие проекты
 
 - **[Трекер привычек · Telegram и FastAPI](https://github.com/vladsu-dev/habit-tracker-bot)**. Бот напоминает о привычках по местному времени. Отметиться можно прямо в сообщении, а исправить отметку — до полуночи. Рассылка вынесена в отдельный процесс; на PostgreSQL проверено, что два одновременных запроса не создадут две одинаковые привычки. [Логика напоминаний](https://github.com/vladsu-dev/habit-tracker-bot/blob/main/app/reminders.py) · [Тесты блокировок](https://github.com/vladsu-dev/habit-tracker-bot/blob/main/tests/test_reminders.py) · [Интеграционный тест](https://github.com/vladsu-dev/habit-tracker-bot/blob/main/tests/test_service.py)
-- **[Django CRM · от первого обращения до договора](https://github.com/vladsu-dev/django-crm)**. Учебная CRM, в которой я разбирался с ролями и правами: оператор, менеджер и маркетолог видят разное. Есть загрузка и скачивание договоров и отчёт по рекламным кампаниям — сколько обращений дошло до сделки и на какую сумму заключены договоры. Стек: Django, PostgreSQL, pytest.
+- **[Django CRM · от первого обращения до договора](https://github.com/vladsu-dev/django-crm)**. CRM с ролями и правами: оператор, менеджер и маркетолог видят разное. Есть загрузка и скачивание договоров и отчёт по рекламным кампаниям — сколько обращений дошло до сделки и на какую сумму заключены договоры. Стек: Django, PostgreSQL, pytest, 50 тестов.
 - **[File Sync · синхронизация с Яндекс Диском](https://github.com/vladsu-dev/yandex-disk-file-sync)**. Небольшая консольная утилита. Сравнивает файлы по хешам и загружает только изменившиеся; лишние файлы отправляет в корзину не сразу, а после следующей успешной синхронизации — так меньше шансов потерять данные из-за ошибки.
-- **«Миронико» · сайт логистической компании** *(закрытый проект)*. Делал предпросмотр на FastAPI и статическую сборку из общих шаблонов Jinja2; тексты и контакты вынесены в JSON. Исходники не публикуются.
-- **[MovieBot · Telegram-бот для поиска фильмов](https://github.com/vladsu-dev/moviebot)**. Учебный проект: подборки фильмов, навигация и история запросов для каждого чата в SQLite.
-- [x] **[Учебные проекты Hyperskill](https://github.com/vladsu-dev?tab=repositories&q=hyperskill)** — восемь небольших работ на Python и Django: от парсера книг и калькуляторов до каталога велосипедов и сервис-центра. В каждом репозитории есть README, тесты, CI и MIT; всего 48 тестов.
+- **«Миронико» · сайт логистической компании** *(закрытый проект)*. Делал многоязычный сайт на Flask и Jinja2: страницы собираются из шаблонов и текстов в JSON, есть форма заявки и автономная статическая сборка для предпросмотра. Исходники не публикуются.
+- **[MovieBot · Telegram-бот для поиска фильмов](https://github.com/vladsu-dev/moviebot)**. Подборки фильмов, навигация и история запросов для каждого чата в SQLite; запросы к API с таймаутами, 9 тестов.
+- **[Учебные проекты Hyperskill](https://github.com/vladsu-dev?tab=repositories&q=hyperskill)** — восемь небольших работ на Python и Django: от парсера книг и калькуляторов до каталога велосипедов и сервис-центра. В каждом репозитории есть README, тесты, CI и MIT; всего 48 тестов.
 
 ## Сертификаты
 
